@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tubelog</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Tubelog</h1>
+      <button id="export" type="button">Export JSON</button>
+    </header>
+
+    <section class="totals">
+      <div class="stat">
+        <span class="label">Today</span>
+        <span class="value" id="today">–</span>
+      </div>
+      <div class="stat">
+        <span class="label">Last 7 days</span>
+        <span class="value" id="week">–</span>
+      </div>
+    </section>
+
+    <h2>Recently watched</h2>
+    <ul id="list"></ul>
+    <p id="empty" hidden>Nothing logged yet. Go watch something on YouTube.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

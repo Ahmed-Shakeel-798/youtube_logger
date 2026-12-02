@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Tubelog",
+  "version": "0.1.0",
+  "description": "Logs the YouTube videos you watch and how long you actually watched them. Everything stays on your machine.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["src/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Tubelog",
+    "default_popup": "src/popup/popup.html"
+  }
+}
